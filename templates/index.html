@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Academic Abstract Classifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Academic Abstract Classifier</h1>
+
+    <form action="/predict" method="POST">
+        <textarea name="abstract" placeholder="Enter abstract here..." required>{{ abstract }}</textarea>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+    <div class="result">
+        <h2>Prediction: {{ prediction }}</h2>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
